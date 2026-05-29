@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clarity QA - AI-Powered QA </title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+</head>
+<body class="bg-gray-950 text-gray-100 font-sans">
+    <!-- Navigation -->
+    <nav class="container mx-auto px-6 py-6">
+        <div class="flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <div class="w-10 h-10 bg-gradient-to-r from-cyan-500 to-blue-600 rounded-lg flex items-center justify-center">
+                    <i class="fas fa-robot text-white text-xl"></i>
+                </div>
+                <span class="text-2xl font-bold bg-gradient-to-r from-cyan-400 to-blue-500 bg-clip-text text-transparent">Clarity QA</span>
+            </div>
+            <div class="hidden md:flex space-x-8">
+                <a href="#features" class="hover:text-cyan-400 transition-colors">Features</a>
+                <a href="#comparison" class="hover:text-cyan-400 transition-colors">Comparison</a>
+                <a href="#testimonials" class="hover:text-cyan-400 transition-colors">Testimonials</a>
+                <a href="#demo" class="hover:text-cyan-400 transition-colors">Try Demo</a>
+            </div>
+            <div class="flex items-center space-x-4">
+                <a href="#" class="hidden md:inline hover:text-cyan-400 transition-colors">Sign In</a>
+                <button class="bg-gradient-to-r from-cyan-500 to-blue-600 hover:from-cyan-600 hover:to-blue-700 text-white font-semibold py-2 px-6 rounded-lg transition-all duration-300 transform hover:scale-105">
+                    Start Free Trial
+                </button>
+                <button class="md:hidden text-gray-400">
+                    <i class="fas fa-bars text-xl"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="container mx-auto px-6 py-16 md:py-24">
+        <div class="max-w-4xl mx-auto text-center">
+            <div class="inline-block px-4 py-2 bg-gradient-to-r from-cyan-900/30 to-blue-900/30 rounded-full border border-cyan-800/50 mb-6">
+                <span class="text-cyan-400 font-medium">AI-Powered QA Testing Company</span>
+            </div>
+            <h1 class="text-4xl md:text-6xl font-bold mb-6 leading-tight">
+                End-to-end QA with AI agents that test like real users
+            </h1>
+            <p class="text-xl text-gray-300 mb-10 max-w-3xl mx-auto">
+                Ship faster, catch bugs earlier, and replace flaky scripts with AI that explores your product.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <button class="bg-gradient-to-r from-cyan-500 to-blue-600 hover:from-cyan-600 hover:to-blue-700 text-white font-semibold py-4 px-8 rounded-lg text-lg transition-all duration-300 transform hover:scale-105 shadow-lg shadow-cyan-500/20">
+                    <i class="fas fa-play-circle mr-2"></i> Start testing with AI
+                </button>
+                <button class="bg-gray-800 hover:bg-gray-700 border border-gray-700 text-white font-semibold py-4 px-8 rounded-lg text-lg transition-all duration-300">
+                    <i class="fas fa-calendar mr-2"></i> Book a demo
+                </button>
+            </div>
+            <div class="mt-12">
+                <p class="text-gray-400 mb-4">Trusted by engineering teams at</p>
+                <div class="flex flex-wrap justify-center items-center gap-8 md:gap-12">
+                    <div class="text-2xl font-bold text-gray-300 opacity-80">Acme Corp</div>
+                    <div class="text-2xl font-bold text-gray-300 opacity-80">StackFlow</div>
+                    <div class="text-2xl font-bold text-gray-300 opacity-80">CloudScale</div>
+                    <div class="text-2xl font-bold text-gray-300 opacity-80">DataStream</div>
+                    <div class="text-2xl font-bold text-gray-300 opacity-80">NexusTech</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Grid -->
+    <section id="features" class="container mx-auto px-6 py-16">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">Everything you need for modern QA</h2>
+                <p class="text-gray-300 text-lg max-w-3xl mx-auto">From exploratory testing to CI/CD integration, TestAI handles your entire testing workflow with intelligent AI agents.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Feature 1 -->
+                <div class="bg-gray-900/50 border border-gray-800 rounded-xl p-6 hover:border-cyan-800 transition-all duration-300 hover:transform hover:-translate-y-1">
+                    <div class="w-12 h-12 bg-gradient-to-r from-cyan-900 to-cyan-800 rounded-lg flex items-center justify-center mb-4">
+                        <i class="fas fa-sitemap text-cyan-400 text-xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Test full user journeys</h3>
+                    <p class="text-gray-300">Web, mobile, and API testing in a single platform. AI agents simulate real user behavior across your entire product.</p>
+                </div>
+                <!-- Feature 2 -->
+                <div class="bg-gray-900/50 border border-gray-800 rounded-xl p-6 hover:border-cyan-800 transition-all duration-300 hover:transform hover:-translate-y-1">
+                    <div class="w-12 h-12 bg-gradient-to-r from-cyan-900 to-cyan-800 rounded-lg flex items-center justify-center mb-4">
+                        <i class="fas fa-bolt text-cyan-400 text-xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Instant PR feedback</h3>
+                    <p class="text-gray-300">Get AI-powered exploratory testing results on every pull request. Catch bugs before they reach production.</p>
+                </div>
+                <!-- Feature 3 -->
+                <div class="bg-gray-900/50 border border-gray-800 rounded-xl p-6 hover:border-cyan-800 transition-all duration-300 hover:transform hover:-translate-y-1">
+                    <div class="w-12 h-12 bg-gradient-to-r from-cyan-900 to-cyan-800 rounded-lg flex items-center justify-center mb-4">
+                        <i class="fas fa-shield-alt text-cyan-400 text-xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">No more flaky tests</h3>
+                    <p class="text-gray-300">AI retries and eliminates flakiness automatically. Get reliable test results every time.</p>
+                </div>
+                <!-- Feature 4 -->
+                <div class="bg-gray-900/50 border border-gray-800 rounded-xl p-6 hover:border-cyan-800 transition-all duration-300 hover:transform hover:-translate-y-1">
+                    <div class="w-12 h-12 bg-gradient-to-r from-cyan-900 to-cyan-800 rounded-lg flex items-center justify-center mb-4">
+                        <i class="fas fa-comment-alt text-cyan-400 text-xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Plain English test creation</h3>
+                    <p class="text-gray-300">Describe tests in natural language. AI converts your instructions into executable test cases.</p>
+                </div>
+                <!-- Feature 5 -->
+                <div class="bg-gray-900/50 border border-gray-800 rounded-xl p-6 hover:border-cyan-800 transition-all duration-300 hover:transform hover:-translate-y-1">
+                    <div class="w-12 h-12 bg-gradient-to-r from-cyan-900 to-cyan-800 rounded-lg flex items-center justify-center mb-4">
+                        <i class="fas fa-chart-bar text-cyan-400 text-xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Actionable reports</h3>
+                    <p class="text-gray-300">Detailed reports with console logs, screenshots, and video recordings. Pinpoint issues faster.</p>
+                </div>
+                <!-- Feature 6 -->
+                <div class="bg-gray-900/50 border border-gray-800 rounded-xl p-6 hover:border-cyan-800 transition-all duration-300 hover:transform hover:-translate-y-1">
+                    <div class="w-12 h-12 bg-gradient-to-r from-cyan-900 to-cyan-800 rounded-lg flex items-center justify-center mb-4">
+                        <i class="fas fa-plug text-cyan-400 text-xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Seamless integrations</h3>
+                    <p class="text-gray-300">Connect with GitHub, Slack, Linear, Jira, and your CI/CD pipeline. Workflows that fit your stack.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Comparison Table -->
+    <section id="comparison" class="container mx-auto px-6 py-16">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">Why TestAI outperforms traditional approaches</h2>
+                <p class="text-gray-300 text-lg max-w-3xl mx-auto">See how AI-powered testing compares to manual testing and traditional automation tools.</p>
+            </div>
+            <div class="overflow-x-auto rounded-xl border border-gray-800">
+                <table class="w-full">
+                    <thead>
+                        <tr class="bg-gray-900">
+                            <th class="text-left p-6 font-bold text-lg">Testing Capability</th>
+                            <th class="text-center p-6 font-bold text-lg bg-gradient-to-r from-cyan-900/30 to-blue-900/30">TestAI</th>
+                            <th class="text-center p-6 font-bold text-lg">Manual Testing</th>
+                            <th class="text-center p-6 font-bold text-lg">Traditional E2E Tools</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr class="border-b border-gray-800 hover:bg-gray-900/50">
+                            <td class="p-6 font-medium">Identifies new test cases</td>
+                            <td class="text-center p-6"><i class="fas fa-check-circle text-green-500 text-xl"></i></td>
+                            <td class="text-center p-6"><i class="fas fa-times-circle text-red-500 text-xl"></i></td>
+                            <td class="text-center p-6"><i class="fas fa-times-circle text-red-500 text-xl"></i></td>
+                        </tr>
+                        <tr class="border-b border-gray-800 hover:bg-gray-900/50">
+                            <td class="p-6 font-medium">Ensures up-to-date tests</td>
+                            <td class="text-center p-6"><i class="fas fa-check-circle text-green-500 text-xl"></i></td>
+                            <td class="text-center p-6"><i class="fas fa-check-circle text-green-500 text-xl"></i></td>
+                            <td class="text-center p-6"><i class="fas fa-times-circle text-red-500 text-xl"></i></td>
+                        </tr>
+                        <tr class="border-b border-gray-800 hover:bg-gray-900/50">
+                            <td class="p-6 font-medium">Detects non-functional issues</td>
+                            <td class="text-center p-6"><i class="fas fa-check-circle text-green-500 text-xl"></i></td>
+                            <td class="text-center p-6"><i class="fas fa-check-circle text-green-500 text-xl"></i></td>
+                            <td class="text-center p-6"><i class="fas fa-times-circle text-red-500 text-xl"></i></td>
+                        </tr>
+                        <tr class="border-b border-gray-800 hover:bg-gray-900/50">
+                            <td class="p-6 font-medium">Bug detection rate</td>
+                            <td class="text-center p-6"><span class="bg-gradient-to-r from-green-900/30 to-green-800/30 px-4 py-2 rounded-full font-bold">95%</span></td>
+                            <td class="text-center p-6"><span class="bg-gray-800 px-4 py-2 rounded-full">80%</span></td>
+                            <td class="text-center p-6"><span class="bg-gray-800 px-4 py-2 rounded-full">80%</span></td>
+                        </tr>
+                        <tr class="border-b border-gray-800 hover:bg-gray-900/50">
+                            <td class="p-6 font-medium">Test creation time</td>
+                            <td class="text-center p-6"><span class="bg-gradient-to-r from-cyan-900/30 to-blue-900/30 px-4 py-2 rounded-full font-bold">5 min</span></td>
+                            <td class="text-center p-6"><span class="bg-gray-800 px-4 py-2 rounded-full">1 hour</span></td>
+                            <td class="text-center p-6"><span class="bg-gray-800 px-4 py-2 rounded-full">8 hours</span></td>
+                        </tr>
+                        <tr class="border-b border-gray-800 hover:bg-gray-900/50">
+                            <td class="p-6 font-medium">CI/CD integration</td>
+                            <td class="text-center p-6"><i class="fas fa-check-circle text-green-500 text-xl"></i></td>
+                            <td class="text-center p-6"><i class="fas fa-times-circle text-red-500 text-xl"></i></td>
+                            <td class="text-center p-6"><i class="fas fa-check-circle text-green-500 text-xl"></i></td>
+                        </tr>
+                        <tr class="hover:bg-gray-900/50">
+                            <td class="p-6 font-medium">Adapts to UI changes</td>
+                            <td class="text-center p-6"><i class="fas fa-check-circle text-green-500 text-xl"></i></td>
+                            <td class="text-center p-6"><i class="fas fa-check-circle text-green-500 text-xl"></i></td>
+                            <td class="text-center p-6"><i class="fas fa-times-circle text-red-500 text-xl"></i></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Demo -->
+    <section id="demo" class="container mx-auto px-6 py-16">
+        <div class="max-w-4xl mx-auto">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">Try TestAI in action</h2>
+                <p class="text-gray-300 text-lg">Describe a test scenario in plain English and see how AI converts it into an executable test.</p>
+            </div>
+            <div class="bg-gray-900/50 border border-gray-800 rounded-xl p-6 md:p-8">
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                    <div>
+                        <h3 class="text-xl font-bold mb-4">Describe your test</h3>
+                        <div class="mb-4">
+                            <textarea id="testInput" class="w-full h-48 bg-gray-800 border border-gray-700 rounded-lg p-4 text-gray-100 focus:outline-none focus:border-cyan-500 focus:ring-1 focus:ring-cyan-500" placeholder="Example: Test that a user can sign up, add items to cart, and complete checkout successfully">Test that a user can sign up, add items to cart, and complete checkout successfully</textarea>
+                        </div>
+                        <button id="generateTest" class="w-full bg-gradient-to-r from-cyan-500 to-blue-600 hover:from-cyan-600 hover:to-blue-700 text-white font-semibold py-3 px-6 rounded-lg transition-all duration-300">
+                            <i class="fas fa-magic mr-2"></i> Generate AI Test
+                        </button>
+                    </div>
+                        <h3 class="text-xl font-bold mb-4">AI-generated test</h3>
+                        <div class="bg-gray-800 border border-gray-700 rounded-lg p-4 h-48 overflow-y-auto">
+                            <div id="testOutput" class="text-gray-300 font-mono text-sm">
+                                <div class="mb-2 text-cyan-400">// AI-generated test case based on your description</div>
+                                <div class="mb-1">describe('User signup and checkout flow', () => {</div>
+                                <div class="ml-4 mb-1">  it('should complete signup, add to cart, and checkout', async () => {</div>
+                                <div class="ml-8 mb-1">    await page.goto('https://app.example.com/signup');</div>
+                                <div class="ml-8 mb-1">    await page.fill('#email', 'test@example.com');</div>
+                                <div class="ml-8 mb-1">    await page.fill('#password', 'securePassword123');</div>
+                                <div class="ml-8 mb-1">    await page.click('button[type="submit"]');</div>
+                                <div class="ml-8 mb-1">    await page.waitForNavigation();</div>
+                                <div class="ml-8 mb-1">    await page.click('.product-card:first-child .add-to-cart');</div>
+                                <div class="ml-8 mb-1">    await page.click('#cart-icon');</div>
+                                <div class="ml-8 mb-1">    await page.click('#checkout-button');</div>
+                                <div class="ml-8 mb-1">    await page.fill('#shipping-address', '123 Main St');</div>
+                                <div class="ml-8 mb-1">    await page.click('#place-order');</div>
+                                <div class="ml-8 mb-1">    await expect(page.locator('.order-confirmation')).toBeVisible();</div>
+                                <div class="ml-4 mb-1">  });</div>
+                                <div class="mb-1">});</div>
+                            </div>
+                        </div>
+                        <div class="mt-4 text-sm text-gray-400">
+                            <i class="fas fa-info-circle mr-2"></i> This is a demo. TestAI generates executable tests in multiple frameworks.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="testimonials" class="container mx-auto px-6 py-16">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">Trusted by engineering leaders</h2>
+                <p class="text-gray-300 text-lg max-w-3xl mx-auto">See how teams are transforming their QA processes with TestAI.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- Testimonial 1 -->
+                <div class="bg-gray-900/50 border border-gray-800 rounded-xl p-8">
+                    <div class="flex items-center mb-6">
+                        <div class="w-16 h-16 bg-gradient-to-r from-cyan-900 to-blue-900 rounded-full flex items-center justify-center text-2xl font-bold text-white mr-4">
+                            SJ
+                        </div>
+                        <div>
+                            <h4 class="text-xl font-bold">Sarah Johnson</h4>
+                            <p class="text-gray-400">CTO at CloudScale</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-300 mb-6 italic">"TestAI has completely transformed our QA process. We went from spending hundreds of hours on manual testing to having AI agents handle exploratory testing across our entire platform."</p>
+                    <div class="flex items-center">
+                        <div class="bg-gradient-to-r from-green-900/30 to-green-800/30 px-4 py-2 rounded-lg">
+                            <span class="font-bold text-green-400">320h/month</span>
+                            <span class="text-gray-300 ml-2">manual testing saved</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Testimonial 2 -->
+                <div class="bg-gray-900/50 border border-gray-800 rounded-xl p-8">
+                    <div class="flex items-center mb-6">
+                        <div class="w-16 h-16 bg-gradient-to-r from-cyan-900 to-blue-900 rounded-full flex items-center justify-center text-2xl font-bold text-white mr-4">
+                            MR
+                        </div>
+                        <div>
+                            <h4 class="text-xl font-bold">Michael Rodriguez</h4>
+                            <p class="text-gray-400">VP Engineering at StackFlow</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-300 mb-6 italic">"The AI's ability to identify edge cases we hadn't considered is remarkable. We've caught 42% more critical bugs before production since implementing TestAI."</p>
+                    <div class="flex items-center">
+                        <div class="bg-gradient-to-r from-cyan-900/30 to-blue-900/30 px-4 py-2 rounded-lg">
+                            <span class="font-bold text-cyan-400">42% more</span>
+                            <span class="text-gray-300 ml-2">critical bugs caught</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="container mx-auto px-6 py-16">
+        <div class="max-w-4xl mx-auto text-center bg-gradient-to-r from-gray-900 to-gray-800 border border-gray-800 rounded-2xl p-12">
+            <h2 class="text-3xl md:text-4xl font-bold mb-6">Ready to transform your QA process?</h2>
+            <p class="text-xl text-gray-300 mb-10 max-w-2xl mx-auto">Join hundreds of engineering teams that ship faster with AI-powered testing.</p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <button class="bg-gradient-to-r from-cyan-500 to-blue-600 hover:from-cyan-600 hover:to-blue-700 text-white font-semibold py-4 px-8 rounded-lg text-lg transition-all duration-300 transform hover:scale-105">
+                    <i class="fas fa-rocket mr-2"></i> Start free trial
+                </button>
+                <button class="bg-gray-800 hover:bg-gray-700 border border-gray-700 text-white font-semibold py-4 px-8 rounded-lg text-lg transition-all duration-300">
+                    <i class="fas fa-comments mr-2"></i> Talk to sales
+                </button>
+            </div>
+            <p class="text-gray-400 mt-8 text-sm">No credit card required • 14-day free trial • Cancel anytime</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 border-t border-gray-800">
+        <div class="container mx-auto px-6 py-12">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-8 md:mb-0">
+                    <div class="flex items-center space-x-2 mb-4">
+                        <div class="w-8 h-8 bg-gradient-to-r from-cyan-500 to-blue-600 rounded-lg flex items-center justify-center">
+                            <i class="fas fa-robot text-white"></i>
+                        </div>
+                        <span class="text-xl font-bold bg-gradient-to-r from-cyan-400 to-blue-500 bg-clip-text text-transparent">TestAI</span>
+                    </div>
+                    <p class="text-gray-400">AI-powered QA testing for modern engineering teams.</p>
+                </div>
+                <div class="grid grid-cols-2 md:grid-cols-3 gap-8">
+                    <div>
+                        <h4 class="font-bold mb-4">Product</h4>
+                        <ul class="space-y-2">
+                            <li><a href="#" class="text-gray-400 hover:text-cyan-400 transition-colors">Features</a></li>
+                            <li><a href="#" class="text-gray-400 hover:text-cyan-400 transition-colors">Pricing</a></li>
+                            <li><a href="#" class="text-gray-400 hover:text-cyan-400 transition-colors">Integrations</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="font-bold mb-4">Resources</h4>
+                        <ul class="space-y-2">
+                            <li><a href="#" class="text-gray-400 hover:text-cyan-400 transition-colors">Documentation</a></li>
+                            <li><a href="#" class="text-gray-400 hover:text-cyan-400 transition-colors">Blog</a></li>
+                            <li><a href="#" class="text-gray-400 hover:text-cyan-400 transition-colors">Support</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="font-bold mb-4">Company</h4>
+                        <ul class="space-y-2">
+                            <li><a href="#" class="text-gray-400 hover:text-cyan-400 transition-colors">About</a></li>
+                            <li><a href="#" class="text-gray-400 hover:text-cyan-400 transition-colors">Contact</a></li>
+                            <li><a href="#" class="text-gray-400 hover:text-cyan-400 transition-colors">Privacy</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-12 pt-8 text-center text-gray-400">
+                <p>&copy; 2024 TestAI. All rights reserved. AI-powered QA testing platform.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
